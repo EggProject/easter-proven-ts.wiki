@@ -1,0 +1,1 @@
+The pages are published from docs/wiki of the repository.
